@@ -1,0 +1,7 @@
+{
+  "name": "English Repeat Master",
+  "description": "A high-performance English learning application that breaks down articles into sentences for focused repetition, featuring high-quality Gemini TTS and AI-powered translations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
